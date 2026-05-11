@@ -1,0 +1,9 @@
+# Configuration des processus
+# Nom Arrivee CPU IO
+
+P1 0 10 2
+p2 0 2 2
+P3 2 5 0
+
+# Processus supplementaire
+P4 5 8 3
